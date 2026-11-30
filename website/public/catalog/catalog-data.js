@@ -925,5 +925,25 @@ window.CATALOG_PROJECTS = [
                     { src: "/assets/images/catalogue/sceen-community-workshop.jpg", caption: "Residents at a hands-on community workshop" }
                 ],
                 provider: "Sceen"
+            },
+            {
+                id: 57,
+                title: "Circular Living",
+                description: "A distributed plates rental and washing service that replaces single-use disposables with reusable steel tableware at eateries, food courts, and events.",
+                themes: ["Waste & Circular Economy"],
+                time: 4, workload: 4, budget: 4,
+                whatIsIt: "Cutlery-as-a-Service on a simple subscription model: F&B outlets and events are equipped with a full stock of reusable steel tableware (plates, glasses, cutlery), with the entire reverse logistics chain managed for them — used items collected, washed and sanitised at a central facility, and stock replenished daily. The aim is to restrict single-use disposables and bring back the culture of reusables in the neighbourhood.",
+                whyExists: "Bengaluru's quick-service restaurants and food courts rely on single-use disposable tableware — not out of preference, but because of operational hurdles like washing logistics, manpower, and hygiene assurance with reusables. This creates mountains of waste, even when “eco-friendly” disposables are used.",
+                involves: ["Customise and schedule: outlets choose their cutlery sets and delivery times", "Daily exchange: fresh cutlery delivered, used cutlery collected", "Wash and sanitise: professional, hygienic cleaning at the central washing facility", "Ready to reuse: clean cutlery returned to the outlet each day"],
+                whereDone: "Washing centre at JP Nagar (Marenahalli) in Bengaluru, serving around 20 eateries across Jayanagar, VV Puram, and Malleshwaram. Works with restaurants and QSR owners, event organisers, caterers, and consumers choosing a zero-waste experience.",
+                cities: ["Bengaluru"],
+                impact: "More than 15,000 plates and 10,000 spoons washed daily, saving almost 25,000 disposables a day from landfill. Over 7 million disposables kept out of landfill to date from one centre.",
+                whatsNeeded: "Around 1,000 sq ft of space to exchange and wash 10,000 plates a day. 10–50 KW power for commercial dishwashers. Reliable water supply (Kaveri or borewell). Vehicles to transport utensils between restaurants and the washing centre.",
+                links: ["https://www.cutlerybank.org", "https://www.youtube.com/watch?v=VzSmmUcDVFQ", "https://www.youtube.com/shorts/2CefzVe6b_I"],
+                images: [
+                    { src: "/assets/images/catalogue/circular-living-washing-centre.jpg", caption: "The washing centre with its commercial dishwasher line" },
+                    { src: "/assets/images/catalogue/circular-living-plate-sorting.jpg", caption: "Sorting washed plates and cutlery for return to eateries" }
+                ],
+                provider: "Circular Living Private Limited"
             }
         ];
