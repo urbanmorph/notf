@@ -959,7 +959,6 @@ window.CATALOG_PROJECTS = [
                 cities: ["Raipur", "Bhilai"],
                 impact: "Over 200 kg of plastic recycled in the last year through individual action and collection drives. Over 250 kg of textile waste collected for recycling. 8 to 10 kg of e-waste disposed through a registered recycler. 5 to 7 awareness workshops conducted with adults and children. An Eco Club formed with a school, working to inculcate sustainable choices in the future generation.",
                 whatsNeeded: "Storage space for the materials collected. Collaborations with schools, colleges, and corporates for conducting workshops. Collaborations with local initiatives.",
-                links: [],
                 images: [
                     { src: "/assets/images/catalogue/charkha-for-earth-charkha-demo.jpg", caption: "Schoolchildren at a charkha demonstration during a workshop" },
                     { src: "/assets/images/catalogue/charkha-for-earth-awareness-session.jpg", caption: "An outdoor awareness session with schoolchildren" },
