@@ -12,7 +12,7 @@
 // when a catalogue project names a new one (tests/unit/city-map.test.ts checks).
 const CITY_POINTS = {
     Ahmedabad: [23.02, 72.57], Alibaug: [18.64, 72.87], Bengaluru: [12.97, 77.59],
-    Bhopal: [23.26, 77.41], Bhubaneswar: [20.30, 85.82], Bir: [32.04, 76.72],
+    Bhilai: [21.19, 81.35], Bhopal: [23.26, 77.41], Bhubaneswar: [20.30, 85.82], Bir: [32.04, 76.72],
     Bokaro: [23.67, 86.15], Chennai: [13.08, 80.27], 'Chhatrapati Sambhajinagar': [19.88, 75.34],
     Chikhaldara: [21.40, 77.32], Chintamani: [13.40, 78.06], Dehradun: [30.32, 78.03],
     Delhi: [28.61, 77.21], Dharamshala: [32.22, 76.32], Dhubri: [26.02, 89.98],
@@ -26,7 +26,7 @@ const CITY_POINTS = {
     Nagpur: [21.15, 79.09], Nashik: [20.00, 73.79], 'Navi Mumbai': [19.03, 73.03],
     Nellore: [14.44, 79.99], Panvel: [18.99, 73.12], Patan: [23.85, 72.13],
     'Pimpri-Chinchwad': [18.63, 73.80], Puducherry: [11.94, 79.81], Pune: [18.52, 73.86],
-    Ramgarh: [23.63, 85.52], Ranchi: [23.34, 85.31], Silchar: [24.83, 92.78],
+    Raipur: [21.25, 81.63], Ramgarh: [23.63, 85.52], Ranchi: [23.34, 85.31], Silchar: [24.83, 92.78],
     Sivasagar: [26.98, 94.64], Solan: [30.91, 77.10], Solapur: [17.66, 75.91],
     Surat: [21.17, 72.83], Thane: [19.22, 72.98], Una: [31.47, 76.27],
     Varanasi: [25.32, 82.97], 'Vasai-Virar': [19.45, 72.81], Visakhapatnam: [17.69, 83.22],

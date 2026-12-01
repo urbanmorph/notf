@@ -945,5 +945,25 @@ window.CATALOG_PROJECTS = [
                     { src: "/assets/images/catalogue/circular-living-plate-sorting.jpg", caption: "Sorting washed plates and cutlery for return to eateries" }
                 ],
                 provider: "Circular Living Private Limited"
+            },
+            {
+                id: 58,
+                title: "Charkha For Earth",
+                description: "A sustainability initiative that inspires conscious living through community engagement, school programmes, workshops, and collection drives that channel waste to registered recyclers.",
+                themes: ["Waste & Circular Economy"],
+                time: 3, workload: 3, budget: 2,
+                whatIsIt: "Charkha For Earth is a sustainability initiative that inspires conscious living through community engagement, schools, workshops, and more. It runs awareness workshops and collection drives, and supports organisations in adopting sustainable practices that reduce their carbon footprint.",
+                whyExists: "To create awareness, reduce waste, build circularity, and bring people closer to nature. Everyday items like shoes, e-waste, plastic, and textiles are usually discarded without a responsible disposal route; the initiative channels them to registered recyclers instead of landfill.",
+                involves: ["Awareness workshops with adults and children", "Collection drives for plastic, e-waste, textiles, and shoes", "Responsible disposal through registered recyclers across India", "Supporting organisations such as schools and cafes with sustainable practices to reduce their carbon footprint"],
+                whereDone: "Raipur and Bhilai in Chhattisgarh. Works with local initiatives, and mostly with registered recyclers across India for the responsible disposal of waste such as shoes, e-waste, plastic, and textiles.",
+                cities: ["Raipur", "Bhilai"],
+                impact: "Over 200 kg of plastic recycled in the last year through individual action and collection drives. Over 250 kg of textile waste collected for recycling. 8 to 10 kg of e-waste disposed through a registered recycler. 5 to 7 awareness workshops conducted with adults and children. An Eco Club formed with a school, working to inculcate sustainable choices in the future generation.",
+                whatsNeeded: "Storage space for the materials collected. Collaborations with schools, colleges, and corporates for conducting workshops. Collaborations with local initiatives.",
+                images: [
+                    { src: "/assets/images/catalogue/charkha-for-earth-charkha-demo.jpg", caption: "Schoolchildren at a charkha demonstration during a workshop" },
+                    { src: "/assets/images/catalogue/charkha-for-earth-awareness-session.jpg", caption: "An outdoor awareness session with schoolchildren" },
+                    { src: "/assets/images/catalogue/charkha-for-earth-reusable-tableware.jpg", caption: "Reusable bowls and spoons replace disposables at a community celebration" }
+                ],
+                provider: "Charkha For Earth"
             }
         ];
