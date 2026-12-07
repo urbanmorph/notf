@@ -50,7 +50,7 @@ and deploy workflows, and `ACCESS.md` for what write access requires.
 ## Solution Catalogue
 
 [notf.in/catalog](https://www.notf.in/catalog/) lists neighbourhood solutions that
-communities can host (58 projects as of December 2026). It is **static data, not the
+communities can host (59 projects as of December 2026). It is **static data, not the
 database**: every project lives in `website/public/catalog/catalog-data.js`, which also
 feeds the home page carousel and counts.
 
