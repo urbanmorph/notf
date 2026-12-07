@@ -61,7 +61,44 @@ how the process works, photos, links). To add one, map the template's fields ont
 `id`, a valid theme, `cities` the map can place, photos downscaled to about 1400px and
 under 600 KB, an optional filter tag, and a home carousel photo. If the change moves the
 catalogue or solution-provider page layout, regenerate the visual baselines the container
-way (§6).
+way (§6). Without Docker, run the **Visual Regression** workflow on your branch with
+`update_snapshots` ticked (Actions tab, or `gh workflow run visual.yml --ref <branch> -f
+update_snapshots=true`), download its `snapshots` artifact, and commit the changed PNGs.
+
+## Stories
+
+[notf.in/stories](https://www.notf.in/stories/) shows community stories, mostly
+Neighbourhoods of the Future YouTube Shorts with a written version (17 live as of
+December 2026: 16 Bengaluru, 1 Chennai).
+
+- **Where they live:** stories are **not in the repo**. Each one is a row in the Supabase
+  `file_metadata` table (`file_type: 'story'`) plus a Storage file at
+  `stories/<city>/<slug>.md`, and the page reads them at runtime. Publishing a story
+  puts it live straight away; there is no PR.
+- **Fields:** `title`, `city`, `community`, `location`, `themes`, `excerpt` (2 to 3
+  lines for the card), `content` (Markdown body), `youtube_url`, `status`.
+- **Adding one:** use **Add Story** on `/admin/stories.html`. To add several at once,
+  log in to the admin panel and run a console script that calls the `update-file` Edge
+  Function per story, the same path the form uses (see
+  `scripts/seed-bengaluru-stories.js` for the pattern). Never write `file_metadata`
+  directly.
+- **Writing them:** use only what the video and its description say; no invented
+  figures.
+
+## Rendering untrusted content (security)
+
+Anything that comes from the database or a public submission is untrusted. Before it
+goes into `innerHTML`, either escape it (`escapeHtml`) or sanitise the finished HTML with
+**DOMPurify** (pinned `dompurify@3.2.6`, loaded on `/stories/` and the stories,
+communities and organisations admin pages). `marked.parse()` output is never safe on its
+own, because marked passes raw HTML through. Added in PR #48 (December 2026) after a
+review found public join-form fields reaching the admin review screens unescaped;
+`website/tests/visual/stories-xss.spec.ts` guards the stories page.
+
+Open follow-ups: confirm the live anon INSERT policy on `file_metadata` only allows
+`status = 'pending'` (it is not in `supabase/migrations/`), pin `@supabase/supabase-js`
+to an exact version on admin pages, and add a Content-Security-Policy header in
+`vercel.json`.
 
 ## Small Grants page
 
