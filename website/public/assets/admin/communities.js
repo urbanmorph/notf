@@ -768,7 +768,7 @@ function updateStoryPreview() {
 
     // Use marked.js to parse markdown
     if (typeof marked !== 'undefined') {
-        preview.innerHTML = marked.parse(markdown);
+        preview.innerHTML = DOMPurify.sanitize(marked.parse(markdown));
     } else {
         // Fallback to plain text if marked isn't loaded
         preview.innerHTML = '<pre>' + markdown + '</pre>';
@@ -894,7 +894,7 @@ function viewCommunity(id) {
     // Update modal header
     document.getElementById('viewTitle').textContent = name;
     const statusIcon = comm.status === 'active' ? 'fa-circle-check' : comm.status === 'pending' ? 'fa-clock' : 'fa-circle';
-    document.getElementById('viewStatus').innerHTML = `<i class="fa-solid ${statusIcon}"></i> ${comm.status}`;
+    document.getElementById('viewStatus').innerHTML = `<i class="fa-solid ${statusIcon}"></i> ${escapeHtml(comm.status)}`;
     document.getElementById('viewStatus').className = `status-indicator ${comm.status}`;
 
     // Build view content
@@ -1133,7 +1133,8 @@ function viewCommunity(id) {
         `;
     }
 
-    document.getElementById('viewBody').innerHTML = html;
+    // html interpolates publicly submitted fields unescaped; sanitise before injecting
+    document.getElementById('viewBody').innerHTML = DOMPurify.sanitize(html);
 
     // Reset modal position and size
     const modalContent = document.querySelector('#viewModal .modal-content');

@@ -467,7 +467,8 @@
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="/assets/js/data-loader.js"></script>
     <script src="/assets/js/seo-schema.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked@11.1.1/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
     <script>
         // All stories data
         let allStories = [];
@@ -500,6 +501,12 @@
             return `<div class="youtube-embed">
                 <iframe src="https://www.youtube.com/embed/${escapeHtml(videoId)}" frameborder="0" allowfullscreen loading="lazy"></iframe>
             </div>`;
+        }
+
+        // Render story Markdown, sanitised; falls back to escaped text if DOMPurify is missing
+        function safeMarkdown(md) {
+            if (!md) return '';
+            return window.DOMPurify ? DOMPurify.sanitize(marked.parse(md)) : escapeHtml(md);
         }
 
         // Escape HTML to prevent XSS
@@ -651,7 +658,7 @@
                                 ${hasContent ? `
                                     <div class="story-expanded" id="story-expanded-${index}">
                                         ${story.excerpt ? `<p class="story-excerpt">${escapeHtml(story.excerpt)}</p>` : ''}
-                                        <div class="story-content">${marked.parse(story.content)}</div>
+                                        <div class="story-content">${safeMarkdown(story.content)}</div>
                                         <button class="collapse-btn" onclick="toggleStory(${index})">
                                             <i class="fa-solid fa-chevron-up"></i> <span data-i18n="storiesPage.collapse">Collapse</span>
                                         </button>

@@ -497,7 +497,7 @@ function viewOrganization(id) {
     // Update modal header
     document.getElementById('viewTitle').textContent = name;
     const statusIcon = org.status === 'active' ? 'fa-circle-check' : org.status === 'pending' ? 'fa-clock' : 'fa-circle';
-    document.getElementById('viewStatus').innerHTML = `<i class="fa-solid ${statusIcon}"></i> ${org.status}`;
+    document.getElementById('viewStatus').innerHTML = `<i class="fa-solid ${statusIcon}"></i> ${escapeHtml(org.status)}`;
     document.getElementById('viewStatus').className = `status-indicator ${org.status}`;
 
     // Build view content
@@ -626,7 +626,8 @@ function viewOrganization(id) {
         `;
     }
 
-    document.getElementById('viewBody').innerHTML = html;
+    // html interpolates publicly submitted fields unescaped; sanitise before injecting
+    document.getElementById('viewBody').innerHTML = DOMPurify.sanitize(html);
 
     // Reset modal position and size
     const modalContent = document.querySelector('#viewModal .modal-content');

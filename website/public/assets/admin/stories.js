@@ -340,7 +340,7 @@ function viewStory(id) {
 
     const themes = story.metadata?.themes || [];
     const content = story.metadata?.content || '';
-    const renderedContent = content && window.marked ? marked.parse(content) : escapeHtml(content);
+    const renderedContent = content && window.marked ? DOMPurify.sanitize(marked.parse(content)) : escapeHtml(content);
     const youtubeEmbed = getYoutubeEmbed(story.metadata?.youtube_url);
 
     document.getElementById('viewBody').innerHTML = `
@@ -421,7 +421,7 @@ function updateEditorPreview() {
     const text = document.getElementById('editorText').value;
     const preview = document.getElementById('editorPreview');
     if (text && window.marked) {
-        preview.innerHTML = marked.parse(text);
+        preview.innerHTML = DOMPurify.sanitize(marked.parse(text));
     } else {
         preview.innerHTML = '<p style="color: #999; font-style: italic;">Preview will appear here...</p>';
     }
