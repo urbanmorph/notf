@@ -965,5 +965,24 @@ window.CATALOG_PROJECTS = [
                     { src: "/assets/images/catalogue/charkha-for-earth-reusable-tableware.jpg", caption: "Reusable bowls and spoons replace disposables at a community celebration" }
                 ],
                 provider: "Charkha For Earth"
+            },
+            {
+                id: 59,
+                title: "Bengaluru Parks Observatory",
+                description: "A live, citizen-audited dashboard of how accessible Bengaluru's public parks are, built from geotagged volunteer audits of 120+ parks.",
+                themes: ["Placemaking & Urban Ecology"],
+                time: 3, workload: 3, budget: 2,
+                whatIsIt: "A live, citizen-audited dashboard of the accessibility of Bengaluru's public parks, which Pacta believes is India's first. Trained volunteers assessed 120+ parks on a common checklist; every submission is geotagged and mapped to its city corporation, so decision-makers can act on the findings.",
+                whyExists: "Parks are one of the few places left where children with disabilities can play: schools are often inaccessible to them and are no longer required to provide playgrounds. Yet only 34.8% of parks let a wheelchair user enter without a barrier. The Rights of Persons with Disabilities Act, 2016 already obliges authorities to make public spaces accessible, but there was no consolidated, park-level baseline to track progress against. The Observatory provides that reference database. It is also useful for senior citizens with restricted mobility or age-related disabilities, and for anyone with a temporary disability.",
+                involves: ["Training volunteers on a common checklist covering entrances, pathways, signage, play areas, maintenance, facilities and operations, using a questionnaire built by Pacta", "Volunteers visiting each park, assessing it and submitting a geotagged audit", "Mapping audits to city corporations and publishing them on the live dashboard", "Sharing findings with the city authority and corporations", "An open volunteer drive: citizens, including persons with disabilities, can add more parks via the list on the dashboard", "Working with volunteering institutes for volunteers, the disability community for validation, and educational institutes for interns"],
+                whereDone: "Bengaluru-wide: 120+ parks across five city corporations. The 2026 work builds on a 2023 pilot with Kilikili.",
+                cities: ["Bengaluru"],
+                impact: "120+ parks audited in June and July, each geotagged and mapped to its city corporation. Only 34.8% of parks allow barrier-free wheelchair entry; 29.5% have toilets and 10.6% a park map. 62.3% have wheelchair-friendly pathways; 73.2% have play equipment, and 75.5% of that equipment is usable by children of different abilities. The data is public and readily available on the dashboard.",
+                whatsNeeded: "From the city authority and corporations: add park accessibility as a design category using the Observatory data, make accessibility a core criterion, name a nodal officer, and plan for the parks with the largest gaps. From citizens and partners: volunteers, including persons with disabilities, to audit more parks and keep the data current.",
+                links: ["https://www.pacta.in/bengaluru-parks-accessibility-dashboard"],
+                images: [
+                    { src: "/assets/images/catalogue/bengaluru-parks-observatory-parks-map.jpg", caption: "The dashboard's map of parks audited across Bengaluru" }
+                ],
+                provider: "Pacta"
             }
         ];
