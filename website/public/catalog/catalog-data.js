@@ -984,5 +984,26 @@ window.CATALOG_PROJECTS = [
                     { src: "/assets/images/catalogue/bengaluru-parks-observatory-parks-map.jpg", caption: "The dashboard's map of parks audited across Bengaluru" }
                 ],
                 provider: "Pacta"
+            },
+            {
+                id: 60,
+                title: "Climate Action Live",
+                description: "India's first climate solutions journalism platform, taking readers from intent to action through ground reporting plus directories of solution providers, climate careers and events.",
+                themes: ["Energy & Climate"],
+                time: 3, workload: 3, budget: 2,
+                whatIsIt: "Climate Action Live (CAL) is a climate solutions journalism platform that combines deep-dive ground reporting and storytelling with ecosystem tools: Green Pages, a curated, searchable directory of the solution providers its stories cover; Career Catalysts, a free directory for people who want their work to matter for the planet; and an events database to help people find networks, community, knowledge and momentum.",
+                whyExists: "Many people want to make sustainable choices, build careers in the climate sector or contribute to solutions, but knowing where to look, what to trust and how to get involved is not easy. Climate information is fragmented, opportunities are hard to discover and promising solutions struggle for visibility. CAL bridges these gaps with independent, solutions-focused journalism linked to practical tools, so citizens can make informed choices, professionals can build relevant skills, innovators gain visibility and businesses find a market to scale.",
+                involves: ["Credible, evidence-led reporting on India's climate transition and climate economy: what is changing, what is working, what isn't, and where the gaps remain", "Directories that organise this knowledge: solution providers, climate jobs, fellowships and internships, and events", "Outreach through events, trainings, quizzes, games, film screenings, contests and consumer awareness workshops", "Sessions in community centres and higher education institutes that turn readers into participants", "Pathways from a story to action: civic engagement, joining events, exploring climate careers, or finding solutions for a sustainable life"],
+                whereDone: "Pan India, with a significant focus on eco-sensitive areas such as mountains, grasslands and coastal areas.",
+                cities: [],
+                impact: "114+ stories published since April 2026. 13,000+ organic followers on Instagram and LinkedIn. Syndication, media and knowledge partnerships with Down To Earth, Mathrubhumi, EastMojo, The Indian Express (Earth Inherited), Sustainability Mafia, Recommerce and the ALT Environmental Film Festival. Selected by Venture Studio to refine its business model.",
+                whatsNeeded: "From the community: venues and seating for events and workshops. From the ecosystem: opportunities to act as media partner for climate events, free venues for events and workshops, leads for workshops, trainings, events and speaker sessions, and funding support from foundations and philanthropies.",
+                links: ["https://www.climateaction.live/", "https://circulardispatch.substack.com/", "https://www.linkedin.com/company/climate-action-live/", "https://www.instagram.com/climateactionlive/"],
+                images: [
+                    { src: "/assets/images/catalogue/climate-action-live-college-talk.jpg", caption: "A Climate Action Live talk at VITM, Bengaluru" },
+                    { src: "/assets/images/catalogue/climate-action-live-community-session.jpg", caption: "Participants at a community session in a library space" },
+                    { src: "/assets/images/catalogue/climate-action-live-group-activity.jpg", caption: "Small-group work during a Climate Action Live workshop" }
+                ],
+                provider: "Climate Action Live"
             }
         ];
