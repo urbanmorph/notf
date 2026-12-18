@@ -1005,5 +1005,25 @@ window.CATALOG_PROJECTS = [
                     { src: "/assets/images/catalogue/climate-action-live-group-activity.jpg", caption: "Small-group work during a Climate Action Live workshop" }
                 ],
                 provider: "Climate Action Live"
+            },
+            {
+                id: 61,
+                title: "Sushaasan",
+                description: "A civic platform that turns scattered resident complaints into one clear, costed plan for each real problem in a ward, and closes an issue only when residents confirm it is fixed.",
+                themes: ["Governance & Policy"],
+                time: 3, workload: 3, budget: 2,
+                whatIsIt: "Sushaasan (sushaasan.in) is a civic platform that turns scattered resident complaints into one clear plan for each real problem in a ward. It clusters duplicate reports into root causes, sends the ward officer a researched and costed solution brief, and closes an issue only when residents confirm it is fixed on the ground. It helps citizens and ward officers work on the same problems together, as one team, instead of blaming each other. Key collaborators include the Sarvam AI Startup Programme, the Opencity.in Data Community and the CESS civic platforms group.",
+                whyExists: "On 1 September 2026, the Pune Municipal Corporation had 14,644 pending complaints, and a Parisar audit found only 23 of 302 tracked complaints resolved within 15 days. One garbage pile can be reported by 30 to 50 residents across apps, WhatsApp and social media, so officers sort duplicates instead of fixing root causes, and complaints are often marked resolved when nothing has changed. Sushaasan closes that loop with a short, ranked list of real problems, a practical and costed fix for each, and residents who verify the result, so good work by officers becomes visible to everyone.",
+                involves: ["A ward map where residents report issues and public posts about the ward are gathered", "Clustering duplicate reports into one ranked issue per real problem", "Costed solution briefs drawn from research, local experts and civic groups", "A ward officer dashboard with issues ranked by severity", "Closure only after residents or civic group representatives verify the fix", "Residents only need a phone: report once, follow the status, and confirm the fix"],
+                whereDone: "Pune: city-wide ward map, with deeper work in Kondhwa, NIBM, Salunke Vihar and Wanowrie. Bengaluru and Mumbai: ward maps live, at an early stage.",
+                cities: ["Pune", "Bengaluru", "Mumbai"],
+                impact: "Live in Pune since May 2026, with ward maps for Bengaluru and Mumbai. About 5,000 residents have used Sushaasan and about 2,000 citizen reports have been clustered in Pune, producing 345 costed ward plans worth about Rs 9.23 crore. In Ward 47, Kondhwa Budruk, 28 resident posts became one Rs 2.05 crore, 156-day plan.",
+                whatsNeeded: "From the community: resident welfare associations and civic groups to report issues and verify fixes, photos, videos and on-ground reports of local issues, and introductions to ward officers and corporators. From other organisations: domain experts to review solution options (roads, ecology, energy, heritage), and open data, such as air quality sensor readings, to show on the ward map.",
+                links: ["https://sushaasan.in", "https://www.punekarnews.in/?p=246436"],
+                images: [
+                    { src: "/assets/images/catalogue/sushaasan-ward-map.jpg", caption: "Ward 47 on the live Sushaasan map, Pune" },
+                    { src: "/assets/images/catalogue/sushaasan-clustered-issue.jpg", caption: "One clustered issue: 21 residents, one garbage problem" }
+                ],
+                provider: "Sushaasan"
             }
         ];
